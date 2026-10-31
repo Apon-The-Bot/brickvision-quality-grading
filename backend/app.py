@@ -440,6 +440,8 @@ def clear_class_data():
 
 if __name__ == "__main__":
     import socket
+import utils.transport
+import utils.session
     port = 5000
     try:
         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:

@@ -4,8 +4,9 @@ temp/
 __pycache__/
 *.pyc
 .idea/
-.vscode/
 dataset/
 *.log
 last_processed.jpg
 Application/
+config.bat
+node_modules

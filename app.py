@@ -103,6 +103,8 @@ async def analyze_image(file: UploadFile = File(...)):
 
 if __name__ == "__main__":
     import socket
+import utils.transport
+import utils.session
     port = 8000
     # Check if port is in use by attempting to bind to it
     try:
